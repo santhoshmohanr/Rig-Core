@@ -5324,6 +5324,8 @@ name = "rig-agent-first-tool-call"
 version = "0.1.0"
 dependencies = [
  "rig",
+ "schemars 1.2.3",
+ "serde",
  "tokio",
 ]
 

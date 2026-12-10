@@ -1,0 +1,11 @@
+[package]
+name = "rig_core_rag_system"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rig = { version = "0.44.0", features = ["pdf"] }
+tokio = { version = "1", features = ["full"] }
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+dotenvy = "0.15.7"
